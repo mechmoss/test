@@ -1,9 +1,10 @@
 GitHub Pull Request Demo
 Version 1.1
 
+Project overview:
+This project helps users manage their tasks.
+
 Project Features:
 - File management
-- Data processing
+- Data processing (sorting and filtering task records)
 - Report generation
-
-This project helps users manage their tasks.
