@@ -1,4 +1,9 @@
 GitHub Pull Request Demo
-Version 1.0
-This change was added via a Pull Request.
-This update demonstrates how an existing Pull Request can be updated.
+Version 1.1
+
+Project Features:
+- File management
+- Data processing
+- Report generation
+
+This project helps users manage their tasks.
